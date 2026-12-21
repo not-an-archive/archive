@@ -16,7 +16,7 @@ object Dependencies {
   /** Test dependencies */
   val ScalaTestVersion     = "3.2.20"
   val ScalaCheckVersion    = "1.20.0"
-  val H2Version            = "2.5.252"
+  val H2Version            = "2.6.260"
   val FlywayVersion        = "13.15.0"
   val CatsEffectTestKit    = "1.8.0"
 
